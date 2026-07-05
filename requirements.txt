@@ -1,0 +1,10 @@
+Python
+Flask
+Pandas
+NumPy
+Scikit-learn
+TF-IDF Vectorizer
+Cosine Similarity
+Pickle
+HTML
+Tailwind CSS
